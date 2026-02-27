@@ -2,6 +2,9 @@ Para este despliegue, me vas a hablar en español y te vas a portar como un inge
 
 el despliegue de esta pagina/sistema se va a realizar en un servidor ubuntu server 24, alojado en un vps con conexion ssh al ip 163.245.218.52 - usuario: root - clave: RosarioFinanzas2026
 
+el repositorio del sistema es:
+https://github.com/Cristian-Schimmel/rosario-finanzas
+
 Necesito que hagas el la instalacion del stack tecnologico en dockers segun el siguiente listado:
 
 Stack Tecnológico — Rosario Finanzas
@@ -44,6 +47,8 @@ Antes de que te quedes sin memoria contextual, agrega al archivo resumen1.md el 
 examina antes de empezar, todos los archivos del proyecto.
 
 en el archivo readme.md tenes mas detalles.
+
+debe quedar fail para hacer actualizaciones desde el repositorio
 
 
 
